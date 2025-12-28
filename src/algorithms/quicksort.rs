@@ -33,10 +33,9 @@ pub fn quicksort(mut arr: Vec<i32>) -> Vec<i32> {
     sorted_left
 }
 
-
 #[cfg(test)]
 mod tests {
-    use crate::algorithms::sorting::quicksort::quicksort;
+    use crate::algorithms::quicksort::quicksort;
 
     #[test]
     fn should_sort() {

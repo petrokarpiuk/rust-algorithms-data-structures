@@ -1,9 +1,9 @@
-/// Implements a substring search algorighm
+/// Implements a substring search algorithm
 ///
 /// Time Complexity - O(n²)
 ///
 /// Space Complexity O(1)
-/// 
+///
 /// Better algorithms: Knuth–Morris–Pratt (KMP) or Rabin–Karp. They avoid re-checking characters on mismatches and run in O(n + m).
 ///
 pub fn run(text: &str, pattern: &str) -> bool {

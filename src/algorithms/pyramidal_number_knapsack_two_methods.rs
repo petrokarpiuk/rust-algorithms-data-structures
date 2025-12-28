@@ -104,7 +104,7 @@ fn build_single_num_pyramids(max_num: u64) -> Vec<u64> {
 }
 
 fn to_pyramidal_number(number: u64) -> u64 {
-    return (number.pow(3) - number)/ 6;
+    return (number.pow(3) - number) / 6;
 }
 
 #[cfg(test)]
@@ -112,9 +112,7 @@ mod tests {
     use crate::algorithms::pyramidal_number_knapsack_two_methods::run;
     #[test]
     fn should_check_numbers() {
-        let test_cases = vec![
-            (169, 4)
-        ];
+        let test_cases = vec![(169, 4)];
 
         for (k, expected) in test_cases {
             let result = run(k, 1_000_000_000);

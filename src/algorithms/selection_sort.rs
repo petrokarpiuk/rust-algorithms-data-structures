@@ -1,9 +1,9 @@
 /// Implements Selection Sort Algorithm
-/// 
-/// Insets the smallest next element into a current position.
 ///
-/// Time Complexity - O(n²) 
-/// 
+/// Inserts the smallest next element into a current position.
+///
+/// Time Complexity - O(n²)
+///
 /// Space Complexity O(1)
 ///
 pub fn run(mut arr: Vec<i32>) -> Vec<i32> {
@@ -20,7 +20,7 @@ pub fn run(mut arr: Vec<i32>) -> Vec<i32> {
 
             checked_elem_idx += 1;
         }
-        arr.swap(idx,  min_idx);
+        arr.swap(idx, min_idx);
     }
 
     arr
@@ -28,7 +28,7 @@ pub fn run(mut arr: Vec<i32>) -> Vec<i32> {
 
 #[cfg(test)]
 mod tests {
-    use crate::algorithms::sorting::selection_sort::run;
+    use crate::algorithms::selection_sort::run;
 
     #[test]
     fn should_sort() {

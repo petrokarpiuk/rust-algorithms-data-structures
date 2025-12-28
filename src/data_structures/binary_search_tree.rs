@@ -2,7 +2,7 @@ use std::cmp::Ordering;
 
 /// Implements Binary Search Tree Data structure
 ///
-/// Time Complexity - Log(n) for a well balaced tree. Worst case - n.
+/// Time Complexity - Log(n) for a well balanced tree. Worst case - n.
 ///
 
 #[derive(Debug)]

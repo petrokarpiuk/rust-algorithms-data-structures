@@ -1,7 +1,7 @@
 /// Implements Insertion Sort Algorithm
-/// 
-/// Time Complexity - O(n²) 
-/// 
+///
+/// Time Complexity - O(n²)
+///
 /// Space Complexity O(1)
 pub fn run(mut arr: Vec<i32>) -> Vec<i32> {
     for i in 1..arr.len() {
@@ -10,7 +10,10 @@ pub fn run(mut arr: Vec<i32>) -> Vec<i32> {
 
         // moving current elem to the left. all bigger elements will be moved to the right
         while checked_index > 0 && arr[checked_index - 1] > element {
-            println!("Arr {:?}, current element={}, checked index={}", arr, element, checked_index);
+            println!(
+                "Arr {:?}, current element={}, checked index={}",
+                arr, element, checked_index
+            );
             let previous_element = arr[checked_index - 1];
 
             arr[checked_index] = previous_element;
@@ -24,10 +27,9 @@ pub fn run(mut arr: Vec<i32>) -> Vec<i32> {
     arr
 }
 
-
 #[cfg(test)]
 mod tests {
-    use crate::algorithms::sorting::insertion_sort::run;
+    use crate::algorithms::insertion_sort::run;
 
     #[test]
     fn should_sort() {
