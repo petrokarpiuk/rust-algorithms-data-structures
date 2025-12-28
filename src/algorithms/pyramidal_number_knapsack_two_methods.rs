@@ -1,6 +1,6 @@
 use std::collections::HashSet;
 
-/// Implements a knapsack two methods algorighm
+/// Implements a knapsack two methods algorithm
 ///
 /// A pyramidal number is a number of the form (m3 − m) / 6, for m >= 2.
 /// Thus, the first several pyramidal numbers are 1, 4, 10, 20, 35, 56, 84, 120, and 165.
@@ -11,7 +11,7 @@ use std::collections::HashSet;
 /// Space Complexity O(1)
 ///
 ///
-pub fn run(input_number: u64, max_number: u64) -> u8 {
+pub fn pyramidal_number_knapsack(input_number: u64, max_number: u64) -> u8 {
     if input_number == 0 {
         return 0;
     }
@@ -109,13 +109,13 @@ fn to_pyramidal_number(number: u64) -> u64 {
 
 #[cfg(test)]
 mod tests {
-    use crate::algorithms::pyramidal_number_knapsack_two_methods::run;
+    use crate::algorithms::pyramidal_number_knapsack_two_methods::pyramidal_number_knapsack;
     #[test]
     fn should_check_numbers() {
         let test_cases = vec![(169, 4)];
 
         for (k, expected) in test_cases {
-            let result = run(k, 1_000_000_000);
+            let result = pyramidal_number_knapsack(k, 1_000_000_000);
 
             assert_eq!(
                 result, expected,
@@ -127,7 +127,7 @@ mod tests {
 
     #[test]
     fn should_return_false_for_zero_and_one() {
-        assert_eq!(run(0, 1_000_000), 0);
-        assert_eq!(run(1, 1_000_000), 0);
+        assert_eq!(pyramidal_number_knapsack(0, 1_000_000), 0);
+        assert_eq!(pyramidal_number_knapsack(1, 1_000_000), 0);
     }
 }

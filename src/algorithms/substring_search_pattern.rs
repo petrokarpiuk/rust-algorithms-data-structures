@@ -6,7 +6,7 @@
 ///
 /// Better algorithms: Knuth–Morris–Pratt (KMP) or Rabin–Karp. They avoid re-checking characters on mismatches and run in O(n + m).
 ///
-pub fn run(text: &str, pattern: &str) -> bool {
+pub fn substring_search(text: &str, pattern: &str) -> bool {
     let text_chars: Vec<char> = text.chars().collect();
     let pattern_chars: Vec<char> = pattern.chars().collect();
 
@@ -37,22 +37,22 @@ pub fn run(text: &str, pattern: &str) -> bool {
 
 #[cfg(test)]
 mod tests {
-    use crate::algorithms::substring_search_pattern::run;
+    use crate::algorithms::substring_search_pattern::substring_search;
     #[test]
     fn should_find_simple() {
-        let result = run("hi", "hi");
+        let result = substring_search("hi", "hi");
         assert_eq!(result, true)
     }
 
     #[test]
     fn should_find() {
-        let result = run("Hello kitty", "kitty");
+        let result = substring_search("Hello kitty", "kitty");
         assert_eq!(result, true)
     }
 
     #[test]
     fn should_not_match() {
-        let result = run("Hello kitty", "water");
+        let result = substring_search("Hello kitty", "water");
         assert_eq!(result, false)
     }
 }
